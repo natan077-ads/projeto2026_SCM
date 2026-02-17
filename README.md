@@ -1,2 +1,2 @@
 # projeto2026_SCM
-projeto de software 2026
+Exercicio de configuração de software
